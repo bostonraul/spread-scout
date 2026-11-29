@@ -12,6 +12,54 @@
    },
    "auto": true
   },
+  "auto-ba18134b3091": {
+   "title": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
+   "date": "2026-11-27",
+   "category": "Capital flows",
+   "scope": "Market",
+   "summary": "SEBI published this on 2026-11-27.",
+   "source": {
+    "label": "SEBI",
+    "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html"
+   },
+   "auto": true
+  },
+  "auto-6ed92d436490": {
+   "title": "Reserve Bank of India (White Label ATM Operators) Directions, 2026",
+   "date": "2026-11-27",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "RBI/DPSS/2026-27/479 CO.DPSS.POLC.No.S908/02-10-003/2026-27 November 27, 2026 The White Label ATMs Operators / All Scheduled Commercial Banks, including Regional Rural Banks / Urban Co-operative Banks / State Co-operative Banks / District Central Co-operative Banks / Authorised ATM Network Operators / Card Payment Netw",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13762&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-6b91cd6008a6": {
+   "title": "Reserve Bank of India (Cash Withdrawal Transactions through Automated Teller Machines and Point of Sale Terminals) Directions, 2026",
+   "date": "2026-11-27",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "RBI/DPSS/2026-27/478 CO.DPSS.POLC.No.S-909/02-10-004/2026-27 November 27, 2026 All Scheduled Commercial Banks, including Regional Rural Banks / Urban Co-operative Banks / State Co-operative Banks / District Central Co-operative Banks / Authorised Payment System Providers and System Participants Madam / Dear Sir, Reserv",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13761&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-64635382998f": {
+   "title": "Reserve Bank of India (Digital Payments – Card-based transaction) Directions, 2026",
+   "date": "2026-11-27",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "RBI/DPSS/2026-27/477 CO.DPSS.POLC.No.S910/02-14-001/2026-2027 November 27, 2026 Authorised Payment System Providers and System Participants (Banks and Non-Banks) Madam/ Dear Sir, Reserve Bank of India (Digital Payments &ndash; Card-based transaction) Directions, 2026 Reserve Bank of India has, from time to time, issued",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13760&Mode=0"
+   },
+   "auto": true
+  },
   "auto-a2350e89eee3": {
    "title": "Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 01 Entry",
    "date": "2026-11-26",
@@ -565,18 +613,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-11-28T08:53:58.112Z",
+ "lastRun": "2026-11-29T08:43:52.460Z",
  "sources": {
   "sebi": {
-   "ok": false,
-   "checkedAt": "2026-11-28T08:53:58.112Z",
-   "error": "fetch failed"
+   "ok": true,
+   "checkedAt": "2026-11-29T08:43:52.460Z",
+   "items": 30,
+   "added": 1
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-11-28T08:53:58.112Z",
+   "checkedAt": "2026-11-29T08:43:52.460Z",
    "items": 10,
-   "added": 1
+   "added": 3
   }
  }
 }
