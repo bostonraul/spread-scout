@@ -1,5 +1,53 @@
 {
  "items": {
+  "auto-8edcc6c009ac": {
+   "title": "Release Order – Raja P [Defaulter] (PAN: BKDPR6611L) in the matter of Arvind Remedies Limited under Certificate No. 7704 of 2024",
+   "date": "2026-12-01",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "SEBI published this on 2026-12-01.",
+   "source": {
+    "label": "SEBI",
+    "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-raja-p-defaulter-pan-bkdpr6611l-in-the-matter-of-arvind-remedies-limited-under-certificate-no-7704-of-2024_106029.html"
+   },
+   "auto": true
+  },
+  "auto-c0476581fb90": {
+   "title": "Release Order – M Sasikala [Defaulter] (PAN: BSBPM8534R) in the matter of Arvind Remedies Limited under Certificate No. 7699 of 2024",
+   "date": "2026-12-01",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "SEBI published this on 2026-12-01.",
+   "source": {
+    "label": "SEBI",
+    "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-m-sasikala-defaulter-pan-bsbpm8534r-in-the-matter-of-arvind-remedies-limited-under-certificate-no-7699-of-2024_106027.html"
+   },
+   "auto": true
+  },
+  "auto-7e20b152b93e": {
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
+   "date": "2026-11-30",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "RBI/DOR/2026-27/319 CO.DOR.RAUG.No.270/07-01-000/2026-2027 November 30, 2026 Reserve Bank of India (Urban Co-operative Banks &ndash; Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 Contents A. Licensing of Urban Co-operative Banks (UCBs) 1. Preamble 2. Eligibility 3. Procedure for Application 4. P",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-8ffc6e3ab0a7": {
+   "title": "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026",
+   "date": "2026-11-30",
+   "category": "Rates",
+   "scope": "Market",
+   "summary": "RBI/FMRD/2026-27/480 FMRD.DIRD.No.05/14.01.001/2026-27 November 30, 2026 To All Eligible Market Participants Madam / Sir, Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 Please refer to Paragraph 6 the Statement on Developmental and Regulatory Policies announced as a part of the Bi-monthly ",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0"
+   },
+   "auto": true
+  },
   "auto-b4fdfd702c9f": {
    "title": "Section 42(1) of the Reserve Bank of India Act, 1934 - Change in Daily Minimum Cash Reserve Maintenance Requirement",
    "date": "2026-11-27",
@@ -613,19 +661,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-11-30T09:50:58.047Z",
+ "lastRun": "2026-12-01T17:22:12.096Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-11-30T09:50:58.047Z",
+   "checkedAt": "2026-12-01T17:22:12.096Z",
    "items": 30,
-   "added": 0
+   "added": 2
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-11-30T09:50:58.047Z",
+   "checkedAt": "2026-12-01T17:22:12.096Z",
    "items": 10,
-   "added": 0
+   "added": 2
   }
  }
 }
