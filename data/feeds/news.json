@@ -661,19 +661,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-12-01T17:22:12.096Z",
+ "lastRun": "2026-12-02T22:42:12.531Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-12-01T17:22:12.096Z",
+   "checkedAt": "2026-12-02T22:42:12.531Z",
    "items": 30,
-   "added": 2
+   "added": 0
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-12-01T17:22:12.096Z",
+   "checkedAt": "2026-12-02T22:42:12.531Z",
    "items": 10,
-   "added": 2
+   "added": 0
   }
  }
 }
