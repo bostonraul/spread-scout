@@ -1,5 +1,29 @@
 {
  "items": {
+  "auto-d5342b0554d6": {
+   "title": "Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
+   "date": "2026-12-03",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "SEBI published this on 2026-12-03.",
+   "source": {
+    "label": "SEBI",
+    "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html"
+   },
+   "auto": true
+  },
+  "auto-27887d818c38": {
+   "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+   "date": "2026-12-03",
+   "category": "Capital flows",
+   "scope": "Market",
+   "summary": "RBI/2026-27/320 A.P. (DIR Series) Circular No. 30 December 03, 2026 To, All Authorised Dealers Madam / Sir, Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) &ndash; Amendment Attention of Authorised Dealers is invited to the Master Direction - Risk Management and Inter-Bank Dealings dated ",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0"
+   },
+   "auto": true
+  },
   "auto-8edcc6c009ac": {
    "title": "Release Order – Raja P [Defaulter] (PAN: BKDPR6611L) in the matter of Arvind Remedies Limited under Certificate No. 7704 of 2024",
    "date": "2026-12-01",
@@ -661,19 +685,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-12-02T22:42:12.531Z",
+ "lastRun": "2026-12-04T01:58:56.492Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-12-02T22:42:12.531Z",
+   "checkedAt": "2026-12-04T01:58:56.492Z",
    "items": 30,
-   "added": 0
+   "added": 1
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-12-02T22:42:12.531Z",
+   "checkedAt": "2026-12-04T01:58:56.492Z",
    "items": 10,
-   "added": 0
+   "added": 1
   }
  }
 }
