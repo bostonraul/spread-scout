@@ -1,5 +1,65 @@
 {
  "items": {
+  "auto-4de35936f3d0": {
+   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "date": "2026-12-04",
+   "category": "Capital flows",
+   "scope": "Market",
+   "summary": "RBI notification published this on 2026-12-04.",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-721f3300d848": {
+   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "date": "2026-12-04",
+   "category": "Capital flows",
+   "scope": "Market",
+   "summary": "RBI/2026-27/325 A.P. (DIR Series) Circular No. 31 December 04, 2026 To, All Authorised Persons Madam/Sir, Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 Please refer to paragraph 3 of the Statement on Developmental and Regulatory Policies announced as part of the Bi-monthly Monetar",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-65cfd774d263": {
+   "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+   "date": "2026-12-04",
+   "category": "Rates",
+   "scope": "Market",
+   "summary": "RBI/2026-27/324 DoR.RET.REC.272/12.01.001/2026-27 December 04, 2026 All banks, Madam / Sir, Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate Please refer to our circular DoR.RET.REC.239/12.01.001/2026-27 dated October 07, 2026 on the captioned subject. 2. As announced in the Monetary Policy",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-64a7b93fdf46": {
+   "title": "Standing Liquidity Facility for Primary Dealers",
+   "date": "2026-12-04",
+   "category": "Rates",
+   "scope": "Market",
+   "summary": "RBI/2026-27/323 REF.No.MPD.BC.403/07.01.279/2026-27 December 4, 2026 All Primary Dealers, Standing Liquidity Facility for Primary Dealers As announced in the bi-monthly Monetary Policy Statement, 2026-27 , today, it has been decided by the Monetary Policy Committee (MPC) to increase the policy repo rate under the Liqui",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-137c90521d4f": {
+   "title": "Liquidity Adjustment Facility- Change in rates",
+   "date": "2026-12-04",
+   "category": "Rates",
+   "scope": "Market",
+   "summary": "RBI/2026-27/322 FMOD.MAOG.No.155/01.01.001/2026-27 December 04, 2026 All Liquidity Adjustment Facility (LAF) participants Madam/Sir, Liquidity Adjustment Facility- Change in rates As announced in the Monetary Policy Statement dated December 04, 2026 , it has been decided by the Monetary Policy Committee (MPC) to increa",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0"
+   },
+   "auto": true
+  },
   "auto-d5342b0554d6": {
    "title": "Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
    "date": "2026-12-03",
@@ -685,19 +745,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-12-04T01:58:56.492Z",
+ "lastRun": "2026-12-05T09:00:10.049Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-12-04T01:58:56.492Z",
+   "checkedAt": "2026-12-05T09:00:10.049Z",
    "items": 30,
-   "added": 1
+   "added": 0
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-12-04T01:58:56.492Z",
+   "checkedAt": "2026-12-05T09:00:10.049Z",
    "items": 10,
-   "added": 1
+   "added": 5
   }
  }
 }
