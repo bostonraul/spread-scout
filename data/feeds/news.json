@@ -745,19 +745,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-12-05T09:00:10.049Z",
+ "lastRun": "2026-12-06T08:50:45.042Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-12-05T09:00:10.049Z",
+   "checkedAt": "2026-12-06T08:50:45.042Z",
    "items": 30,
    "added": 0
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-12-05T09:00:10.049Z",
+   "checkedAt": "2026-12-06T08:50:45.042Z",
    "items": 10,
-   "added": 5
+   "added": 0
   }
  }
 }
