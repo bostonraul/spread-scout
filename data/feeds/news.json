@@ -1,5 +1,17 @@
 {
  "items": {
+  "auto-0ed52e15b68b": {
+   "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+   "date": "2026-12-08",
+   "category": "Capital flows",
+   "scope": "Market",
+   "summary": "RESERVE BANK OF INDIA (Financial Markets Regulation Department) (CENTRAL OFFICE) NOTIFICATION MUMBAI, the 04th December, 2026 Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 No. FEMA.396(5)/2026-RB. &mdash; In exercise of the powers conferred by clause (a) of sub-section (2) of sectio",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0"
+   },
+   "auto": true
+  },
   "auto-4de35936f3d0": {
    "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
    "date": "2026-12-04",
@@ -745,19 +757,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-12-07T09:49:03.375Z",
+ "lastRun": "2026-12-08T11:51:11.969Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-12-07T09:49:03.375Z",
+   "checkedAt": "2026-12-08T11:51:11.969Z",
    "items": 30,
    "added": 0
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-12-07T09:49:03.375Z",
+   "checkedAt": "2026-12-08T11:51:11.969Z",
    "items": 10,
-   "added": 0
+   "added": 1
   }
  }
 }
