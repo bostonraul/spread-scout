@@ -1,5 +1,41 @@
 {
  "items": {
+  "auto-20288452bf30": {
+   "title": "Release Order – Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under Certificate No. 9318 of 2026.",
+   "date": "2026-12-10",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "SEBI published this on 2026-12-10.",
+   "source": {
+    "label": "SEBI",
+    "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-under-certificate-no-9318-of-2026-_106207.html"
+   },
+   "auto": true
+  },
+  "auto-ba8803eb89ef": {
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+   "date": "2026-12-10",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "RBI/2026-27/329 DOR.CRE.REC.274/07-01-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks &ndash; Credit Facilities) &ndash; Amendment Directions, 2026 Please refer to Reserve Bank of India (Rural Co-operative Banks &ndash; Credit Facilities) Directions, 2025 (hereinafter referred to as &lsquo",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-d38476017340": {
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+   "date": "2026-12-10",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "RBI/2026-27/328 DOR.CRE.REC.No.273/07-03-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 Table of Contents Introduction Chapter I - Preliminary 1. Short Title and Commencement 2. Applicability 3. Definitions Chapter II - Exposure Norms 4. R",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0"
+   },
+   "auto": true
+  },
   "auto-0ed52e15b68b": {
    "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
    "date": "2026-12-08",
@@ -757,19 +793,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-12-09T12:44:37.013Z",
+ "lastRun": "2026-12-10T15:21:46.544Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-12-09T12:44:37.013Z",
+   "checkedAt": "2026-12-10T15:21:46.544Z",
    "items": 30,
-   "added": 0
+   "added": 1
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-12-09T12:44:37.013Z",
+   "checkedAt": "2026-12-10T15:21:46.544Z",
    "items": 10,
-   "added": 0
+   "added": 2
   }
  }
 }
