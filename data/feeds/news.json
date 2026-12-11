@@ -793,19 +793,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-12-10T15:21:46.544Z",
+ "lastRun": "2026-12-11T16:22:16.445Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-12-10T15:21:46.544Z",
+   "checkedAt": "2026-12-11T16:22:16.445Z",
    "items": 30,
-   "added": 1
+   "added": 0
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-12-10T15:21:46.544Z",
+   "checkedAt": "2026-12-11T16:22:16.445Z",
    "items": 10,
-   "added": 2
+   "added": 0
   }
  }
 }
