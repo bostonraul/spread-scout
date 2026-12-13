@@ -36,6 +36,30 @@
    },
    "auto": true
   },
+  "auto-8b23b3b5b2e8": {
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+   "date": "2026-12-10",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "RBI/2026-27/329 DOR.CRE.REC.274/07-01-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks &ndash; Credit Facilities) &ndash; Amendment Directions, 2026 Please refer to Reserve Bank of India (Rural Co-operative Banks &ndash; Credit Facilities) Directions, 2025 (hereinafter referred to as &lsquo",
+   "source": {
+    "label": "RBI notification",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-ca9ae6d29ee4": {
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+   "date": "2026-12-10",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "RBI/2026-27/328 DOR.CRE.REC.No.273/07-03-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 Table of Contents Introduction Chapter I - Preliminary 1. Short Title and Commencement 2. Applicability 3. Definitions Chapter II - Exposure Norms 4. R",
+   "source": {
+    "label": "RBI notification",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0"
+   },
+   "auto": true
+  },
   "auto-0ed52e15b68b": {
    "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
    "date": "2026-12-08",
@@ -45,6 +69,18 @@
    "source": {
     "label": "RBI notification",
     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-673fead8e96a": {
+   "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+   "date": "2026-12-08",
+   "category": "Capital flows",
+   "scope": "Market",
+   "summary": "RESERVE BANK OF INDIA (Financial Markets Regulation Department) (CENTRAL OFFICE) NOTIFICATION MUMBAI, the 04th December, 2026 Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 No. FEMA.396(5)/2026-RB. &mdash; In exercise of the powers conferred by clause (a) of sub-section (2) of sectio",
+   "source": {
+    "label": "RBI notification",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0"
    },
    "auto": true
   },
@@ -105,6 +141,54 @@
    "source": {
     "label": "RBI notification",
     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-e1e24fd0f623": {
+   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "date": "2026-12-04",
+   "category": "Capital flows",
+   "scope": "Market",
+   "summary": "RBI/FMRD/2026-27/481 FMRD.FMD.07/14.01.006/2026-27 December 04, 2026 Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 Table of Contents Introduction Chapter-I: Preliminary A. Short title and Commencement B. Applicability C. Definitions Chapter-II: Investment Channels A. Investment Ch",
+   "source": {
+    "label": "RBI notification",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-524995e13a69": {
+   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "date": "2026-12-04",
+   "category": "Capital flows",
+   "scope": "Market",
+   "summary": "RBI/2026-27/325 A.P. (DIR Series) Circular No. 31 December 04, 2026 To, All Authorised Persons Madam/Sir, Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 Please refer to paragraph 3 of the Statement on Developmental and Regulatory Policies announced as part of the Bi-monthly Monetar",
+   "source": {
+    "label": "RBI notification",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-aafdee394a78": {
+   "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+   "date": "2026-12-04",
+   "category": "Rates",
+   "scope": "Market",
+   "summary": "RBI/2026-27/324 DoR.RET.REC.272/12.01.001/2026-27 December 04, 2026 All banks, Madam / Sir, Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate Please refer to our circular DoR.RET.REC.239/12.01.001/2026-27 dated October 07, 2026 on the captioned subject. 2. As announced in the Monetary Policy",
+   "source": {
+    "label": "RBI notification",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-fb352c47b6c9": {
+   "title": "Standing Liquidity Facility for Primary Dealers",
+   "date": "2026-12-04",
+   "category": "Rates",
+   "scope": "Market",
+   "summary": "RBI/2026-27/323 REF.No.MPD.BC.403/07.01.279/2026-27 December 4, 2026 All Primary Dealers, Standing Liquidity Facility for Primary Dealers As announced in the bi-monthly Monetary Policy Statement, 2026-27 , today, it has been decided by the Monetary Policy Committee (MPC) to increase the policy repo rate under the Liqui",
+   "source": {
+    "label": "RBI notification",
+    "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0"
    },
    "auto": true
   },
@@ -793,19 +877,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-12-12T15:34:49.551Z",
+ "lastRun": "2026-12-13T14:25:32.063Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-12-12T15:34:49.551Z",
+   "checkedAt": "2026-12-13T14:25:32.063Z",
    "items": 30,
    "added": 0
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-12-12T15:34:49.551Z",
+   "checkedAt": "2026-12-13T14:25:32.063Z",
    "items": 10,
-   "added": 0
+   "added": 7
   }
  }
 }
