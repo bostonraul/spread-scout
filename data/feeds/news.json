@@ -877,19 +877,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-12-13T14:25:32.063Z",
+ "lastRun": "2026-12-14T15:37:12.828Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-12-13T14:25:32.063Z",
+   "checkedAt": "2026-12-14T15:37:12.828Z",
    "items": 30,
    "added": 0
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-12-13T14:25:32.063Z",
+   "checkedAt": "2026-12-14T15:37:12.828Z",
    "items": 10,
-   "added": 7
+   "added": 0
   }
  }
 }
