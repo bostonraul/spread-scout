@@ -1,5 +1,29 @@
 {
  "items": {
+  "auto-eb803a63c85b": {
+   "title": "Review of Periodic Reporting format for Credit Rating Agencies",
+   "date": "2026-12-15",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "SEBI published this on 2026-12-15.",
+   "source": {
+    "label": "SEBI",
+    "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html"
+   },
+   "auto": true
+  },
+  "auto-d47c62e462a1": {
+   "title": "Swap Facility for FCNR (B) Deposits",
+   "date": "2026-12-15",
+   "category": "Capital flows",
+   "scope": "Market",
+   "summary": "RBI/2026-27/331 FMOD.MAOG.No.S292/01.06.016/2026-27 December 15, 2026 All Authorised Dealer Category-I Banks Madam / Sir, Swap Facility for FCNR (B) Deposits Please refer to the Reserve Bank notification FMOD.MAOG.NO.S-56/01.06016/2026-27 dated June 8, 2026 on the captioned subject. 2. With reference to paragraph 3(j) ",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0"
+   },
+   "auto": true
+  },
   "auto-20288452bf30": {
    "title": "Release Order – Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under Certificate No. 9318 of 2026.",
    "date": "2026-12-10",
@@ -877,19 +901,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-12-14T15:37:12.828Z",
+ "lastRun": "2026-12-15T20:18:06.773Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-12-14T15:37:12.828Z",
+   "checkedAt": "2026-12-15T20:18:06.773Z",
    "items": 30,
-   "added": 0
+   "added": 1
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-12-14T15:37:12.828Z",
+   "checkedAt": "2026-12-15T20:18:06.773Z",
    "items": 10,
-   "added": 0
+   "added": 1
   }
  }
 }
