@@ -24,6 +24,78 @@
    },
    "auto": true
   },
+  "auto-8249204fb115": {
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+   "date": "2026-12-15",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "RBI/2026-27/338 DOR.LIC.REC.No.282/07-01-000/2026-27 December 15, 2026 Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Rural Co-operative Banks &ndash; Branch Authorisation) Directions, 2025 dated December 04, 2025 (hereinafte",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-bd685399c7b6": {
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+   "date": "2026-12-15",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "RBI/2026-27/337 DOR.LIC.REC.No.281/07-01-000/2026-27 December 15, 2026 Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Urban Co-operative Banks &ndash; Branch Authorisation) Directions, 2025 dated December 04, 2025 (hereinafte",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-f0d87dddb4b1": {
+   "title": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+   "date": "2026-12-15",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "RBI/2026-27/336 DOR.LIC.REC.No.280/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Regional Rural Banks &ndash; Branch Authorisation) Directions, 2025 dated November 28, 2025 (hereinafter referr",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-bd4b616778ed": {
+   "title": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+   "date": "2026-12-15",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "RBI/2026-27/335 DOR.LIC.REC.No.279/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Local Area Banks &ndash; Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, ",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-f524a1ff92c9": {
+   "title": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+   "date": "2026-12-15",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "RBI/2026-27/334 DOR.LIC.REC.No.278/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Payments Banks &ndash; Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-13ffa9333a0d": {
+   "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+   "date": "2026-12-15",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "RBI/2026-27/332 DOR.LIC.REC.No.276/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Commercial Banks &ndash; Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, ",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0"
+   },
+   "auto": true
+  },
   "auto-20288452bf30": {
    "title": "Release Order – Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under Certificate No. 9318 of 2026.",
    "date": "2026-12-10",
@@ -901,19 +973,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-12-15T20:18:06.773Z",
+ "lastRun": "2026-12-16T12:21:15.953Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-12-15T20:18:06.773Z",
+   "checkedAt": "2026-12-16T12:21:15.953Z",
    "items": 30,
-   "added": 1
+   "added": 0
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-12-15T20:18:06.773Z",
+   "checkedAt": "2026-12-16T12:21:15.953Z",
    "items": 10,
-   "added": 1
+   "added": 6
   }
  }
 }
