@@ -985,19 +985,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-12-17T07:16:15.497Z",
+ "lastRun": "2026-12-18T06:32:30.996Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-12-17T07:16:15.497Z",
+   "checkedAt": "2026-12-18T06:32:30.996Z",
    "items": 30,
    "added": 0
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-12-17T07:16:15.497Z",
+   "checkedAt": "2026-12-18T06:32:30.996Z",
    "items": 10,
-   "added": 1
+   "added": 0
   }
  }
 }
