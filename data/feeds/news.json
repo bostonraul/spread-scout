@@ -1,5 +1,17 @@
 {
  "items": {
+  "auto-92d4078cd9e4": {
+   "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+   "date": "2026-12-24",
+   "category": "Capital flows",
+   "scope": "Market",
+   "summary": "RBI/DPSS/2026-27/485 CO.DPSS.POLC.No.S993/02-10-007/2026-2027 December 24, 2026 Reserve Bank of India (Payment Systems &ndash; Miscellaneous) Directions, 2026 Table of Contents Chapter I - Preliminary 1. Short Title and Commencement 2. Applicability 3. Definitions Chapter &ndash; II &ndash; Payment System - General 4. ",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0"
+   },
+   "auto": true
+  },
   "auto-516ba4c117ab": {
    "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
    "date": "2026-12-22",
@@ -1105,19 +1117,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-12-24T07:25:13.662Z",
+ "lastRun": "2026-12-25T07:38:54.069Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-12-24T07:25:13.662Z",
+   "checkedAt": "2026-12-25T07:38:54.069Z",
    "items": 30,
    "added": 0
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-12-24T07:25:13.662Z",
+   "checkedAt": "2026-12-25T07:38:54.069Z",
    "items": 10,
-   "added": 0
+   "added": 1
   }
  }
 }
