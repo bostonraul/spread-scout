@@ -12,6 +12,18 @@
    },
    "auto": true
   },
+  "auto-843c30be590b": {
+   "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+   "date": "2026-12-24",
+   "category": "Capital flows",
+   "scope": "Market",
+   "summary": "RBI/DPSS/2026-27/483 CO.DPSS.POLC.No.S991/02-10-005/2026-2027 December 24, 2026 Reserve Bank of India (Payment Systems &ndash; Operational Governance) Directions, 2026 Table of Contents Chapter I - Preliminary 1. Short Title and Commencement 2. Applicability 3. Definitions Chapter II &ndash; Operational Risk Management",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0"
+   },
+   "auto": true
+  },
   "auto-516ba4c117ab": {
    "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
    "date": "2026-12-22",
@@ -1117,19 +1129,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-12-26T07:15:28.460Z",
+ "lastRun": "2026-12-27T07:10:36.318Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-12-26T07:15:28.460Z",
+   "checkedAt": "2026-12-27T07:10:36.318Z",
    "items": 30,
    "added": 0
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-12-26T07:15:28.460Z",
+   "checkedAt": "2026-12-27T07:10:36.318Z",
    "items": 10,
-   "added": 0
+   "added": 1
   }
  }
 }
