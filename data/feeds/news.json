@@ -1,5 +1,41 @@
 {
  "items": {
+  "auto-22b805b2f1b4": {
+   "title": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
+   "date": "2026-12-29",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "SEBI published this on 2026-12-29.",
+   "source": {
+    "label": "SEBI",
+    "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html"
+   },
+   "auto": true
+  },
+  "auto-f87cc871a001": {
+   "title": "Government Sponsored Schemes - Implementation",
+   "date": "2026-12-29",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "RBI/2026-27/352 FIDD.CO.GSSD.BC.No.14/09.09.01/2026-27 December 29, 2026 The Chairman / Managing Director / Chief Executive Officer Commercial Banks (including Small Finance Banks), Regional Rural Banks, Urban Co-operative Banks and Rural Co-operative Banks (State Co-operative Banks and District Central Co-operative Ba",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-b99fcbd0e46c": {
+   "title": "Customer Service by Authorised Persons – Cross-border Transactions",
+   "date": "2026-12-29",
+   "category": "Capital flows",
+   "scope": "Market",
+   "summary": "RBI/2026-27/350 A.P. (DIR Series) Circular No. 32 December 29, 2026 To All Authorised Persons Madam / Sir, Customer Service by Authorised Persons &ndash; Cross-border Transactions Attention of Authorised Persons (APs) is invited to Regulation 19 of Foreign Exchange Management (Export and Import of Goods and Services) R",
+   "source": {
+    "label": "RBI notification",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0"
+   },
+   "auto": true
+  },
   "auto-92d4078cd9e4": {
    "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
    "date": "2026-12-24",
@@ -1129,18 +1165,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-12-29T08:18:41.715Z",
+ "lastRun": "2026-12-30T07:53:21.063Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-12-29T08:18:41.715Z",
+   "checkedAt": "2026-12-30T07:53:21.063Z",
    "items": 30,
-   "added": 0
+   "added": 1
   },
   "rbi-notifications": {
-   "ok": false,
-   "checkedAt": "2026-12-29T08:18:41.715Z",
-   "error": "fetch failed"
+   "ok": true,
+   "checkedAt": "2026-12-30T07:53:21.063Z",
+   "items": 10,
+   "added": 2
   }
  }
 }
