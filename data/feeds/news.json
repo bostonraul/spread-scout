@@ -1,5 +1,29 @@
 {
  "items": {
+  "auto-c2efb33e6108": {
+   "title": "Securities and Exchange Board of India (Alternative Investment Funds) (Fourth Amendment) Regulations, 2026",
+   "date": "2026-12-31",
+   "category": "AIFs",
+   "scope": "Market",
+   "summary": "SEBI published this on 2026-12-31.",
+   "source": {
+    "label": "SEBI",
+    "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-alternative-investment-funds-fourth-amendment-regulations-2026_106555.html"
+   },
+   "auto": true
+  },
+  "auto-3c6d99d1b8fc": {
+   "title": "Securities and Exchange Board of India (Depositories and Participants) (Amendment) Regulations, 2026​",
+   "date": "2026-12-31",
+   "category": "Regulatory",
+   "scope": "Market",
+   "summary": "SEBI published this on 2026-12-31.",
+   "source": {
+    "label": "SEBI",
+    "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-depositories-and-participants-amendment-regulations-2026-_106550.html"
+   },
+   "auto": true
+  },
   "auto-22b805b2f1b4": {
    "title": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
    "date": "2026-12-29",
@@ -33,6 +57,30 @@
    "source": {
     "label": "RBI notification",
     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0"
+   },
+   "auto": true
+  },
+  "auto-21c8efe1c5db": {
+   "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 2019 [Last amended on December 29, 2026]",
+   "date": "2026-12-29",
+   "category": "Capital flows",
+   "scope": "Market",
+   "summary": "SEBI published this on 2026-12-29.",
+   "source": {
+    "label": "SEBI",
+    "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-regulations-2019-last-amended-on-december-29-2026-_106543.html"
+   },
+   "auto": true
+  },
+  "auto-d076d0e4cd1e": {
+   "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
+   "date": "2026-12-29",
+   "category": "Capital flows",
+   "scope": "Market",
+   "summary": "SEBI published this on 2026-12-29.",
+   "source": {
+    "label": "SEBI",
+    "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html"
    },
    "auto": true
   },
@@ -1165,19 +1213,19 @@
    "auto": true
   }
  },
- "lastRun": "2026-12-30T07:53:21.063Z",
+ "lastRun": "2026-12-31T07:56:22.117Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2026-12-30T07:53:21.063Z",
+   "checkedAt": "2026-12-31T07:56:22.117Z",
    "items": 30,
-   "added": 1
+   "added": 4
   },
   "rbi-notifications": {
    "ok": true,
-   "checkedAt": "2026-12-30T07:53:21.063Z",
+   "checkedAt": "2026-12-31T07:56:22.117Z",
    "items": 10,
-   "added": 2
+   "added": 0
   }
  }
 }
