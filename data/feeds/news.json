@@ -1213,18 +1213,19 @@
    "auto": true
   }
  },
- "lastRun": "2027-01-01T08:14:33.629Z",
+ "lastRun": "2027-01-02T07:43:05.422Z",
  "sources": {
   "sebi": {
    "ok": true,
-   "checkedAt": "2027-01-01T08:14:33.629Z",
+   "checkedAt": "2027-01-02T07:43:05.422Z",
    "items": 30,
    "added": 0
   },
   "rbi-notifications": {
-   "ok": false,
-   "checkedAt": "2027-01-01T08:14:33.629Z",
-   "error": "HTTP 404"
+   "ok": true,
+   "checkedAt": "2027-01-02T07:43:05.422Z",
+   "items": 0,
+   "added": 0
   }
  }
 }
